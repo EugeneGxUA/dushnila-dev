@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Політика приватності: «Світло і тривоги»</title>
+<style>
+:root{color-scheme:light dark;--bg:#fdf9ff;--fg:#1d1729;--soft:#5c5468;--line:#ddd3e8;--link:#5b3fa0}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1729;--fg:#f1eaf8;--soft:#b9aec8;--line:#3b3150;--link:#8ce6b0}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.8rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}
+a{color:var(--link)}.soft{color:var(--soft)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--line)}
+@media (max-width:36rem){tr:first-child{display:none}tr,td{display:block}td{border:0;padding:.15rem 0}td:first-child{font-weight:600;padding-top:.8rem}tr{border-bottom:1px solid var(--line);padding-bottom:.8rem}}
+hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Політика приватності</h1>
+<p class="soft">Застосунок «Світло і тривоги» (dev.dushnila.svitlo). Розробник: Dushnila Dev. Чинна з 30 грудня 2026 року. <a href="#en">English version</a></p>
+<p>Застосунок не має реєстрації, реклами й аналітики. Розробник не має власного сервера й не отримує від застосунку жодних даних про тебе.</p>
+
+<h2>Що зберігається на телефоні</h2>
+<p>Обрані область, черга, район, вигляд віджета й останній завантажений графік. Вони не потрапляють у хмарну резервну копію Android. Застосунок не просить доступу до геолокації, контактів чи файлів: область ти обираєш вручну.</p>
+
+<h2>Що йде з телефона в інтернет</h2>
+<p>Щоб показати графік і карту, застосунок завантажує дані з чужих серверів через HTTPS. Як і будь-який сайт, такий сервер бачить твою IP-адресу, час запиту та назву й версію застосунку. Крім того:</p>
+<div class="wrap"><table>
+<tr><th>Сервер</th><th>Що ще він бачить</th><th>Коли</th></tr>
+<tr><td>GitHub (файли Світлобота й outage-data-ua)</td><td>Файл якої області або черги завантажено</td><td>Приблизно раз на 30 хвилин, поки є віджет</td></tr>
+<tr><td>YASNO</td><td>Графік якого міста чи області завантажено: Київ або Дніпропетровщина. Чергу не передаємо</td><td>Лише якщо обрано ці місця</td></tr>
+<tr><td>NEPTUN</td><td>Лише саме з'єднання. Область не передаємо</td><td>Лише поки карту тривог увімкнено й світиться екран</td></tr>
+</table></div>
+<p>Ці дані потрібні тільки для роботи застосунку. Ми не продаємо їх і не передаємо для реклами. Як довго сервери зберігають свої журнали, визначають їхні власники: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://yasno.com.ua">YASNO</a>, <a href="https://neptun.in.ua">NEPTUN</a>.</p>
+
+<p>Посилання на сайти джерел і операторів відкриваються у твоєму браузері. Там діють правила цих сайтів.</p>
+
+<h2>Google Play</h2>
+<p>Якщо застосунок встановлено з Google Play, Google може показувати розробникові узагальнену статистику встановлень і збоїв. Її збирає Google за власними правилами, а не застосунок.</p>
+
+<h2>Як видалити дані</h2>
+<p>Прибери віджет, і його налаштування зітруться з телефона. Щоб стерти все, очисти дані застосунку в налаштуваннях Android або видали його. У розробника видаляти нічого, бо він нічого не зберігає.</p>
+
+<h2>Діти</h2>
+<p>Застосунок не призначений спеціально для дітей і не збирає даних про вік.</p>
+
+<h2>Зміни й питання</h2>
+<p>Якщо політика зміниться, нова версія з'явиться на цій сторінці з новою датою. Питання про приватність: <a href="mailto:dushnila.dev@gmail.com">dushnila.dev@gmail.com</a>. Якщо напишеш, твоя адреса й лист потрібні лише для відповіді.</p>
+
+<hr>
+<section id="en" lang="en">
+<h1>Privacy policy</h1>
+<p class="soft">App: “Світло і тривоги” (dev.dushnila.svitlo). Developer: Dushnila Dev. Effective 30 December 2026.</p>
+<p>The app has no accounts, ads or analytics. The developer runs no server and receives no data about you from the app.</p>
+<h2>Stored on your phone</h2>
+<p>The region, outage group, district and widget look you choose, and the last downloaded schedule. They are excluded from Android cloud backup. The app does not request access to your location, contacts or files: you pick the region by hand.</p>
+<h2>Sent over the internet</h2>
+<p>The app downloads schedules and alert data from third-party servers over HTTPS. Like any website, such a server sees your IP address, the time of the request, and the app name and version. In addition:</p>
+<div class="wrap"><table>
+<tr><th>Server</th><th>What else it sees</th><th>When</th></tr>
+<tr><td>GitHub (Svitlobot and outage-data-ua files)</td><td>Which region or outage group file is downloaded</td><td>About every 30 minutes while a widget exists</td></tr>
+<tr><td>YASNO</td><td>Which area's schedule is downloaded: Kyiv or Dnipropetrovsk region. The outage group is not sent</td><td>Only if you chose one of these places</td></tr>
+<tr><td>NEPTUN</td><td>Only the connection itself. Your region is not sent</td><td>Only while you have the alert map turned on and the screen is lit</td></tr>
+</table></div>
+<p>This data is used only to make the app work. We do not sell it or pass it on for advertising. The owners of these servers decide how long they keep their logs: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://yasno.com.ua">YASNO</a>, <a href="https://neptun.in.ua">NEPTUN</a>.</p>
+<p>Links to data sources and power companies open in your browser, where those sites' own rules apply.</p>
+<h2>Google Play</h2>
+<p>If you installed the app from Google Play, Google may show the developer aggregated install and crash statistics. Google collects them under its own rules; the app does not.</p>
+<h2>Deleting your data</h2>
+<p>Remove a widget and its settings are erased from the phone. To erase everything, clear the app's data in Android settings or uninstall it. The developer holds nothing to delete.</p>
+<h2>Children</h2>
+<p>The app is not directed at children and does not collect age data.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will appear on this page with a new date. Privacy questions: <a href="mailto:dushnila.dev@gmail.com">dushnila.dev@gmail.com</a>. If you write to us, your address and message are used only to reply.</p>
+</section>
+</main>
+</body>
+</html>
